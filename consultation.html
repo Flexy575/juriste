@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Demander une Consultation — LAW & TAX; Internationnal Office</title>
+  <meta name="description" content="Prenez rendez-vous pour une consultation juridique avec LAW & TAX. Tarifs transparents et réponse sous 24h." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,600;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo"><span class="barre"></span>LAW & TAX; International Office</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="index.html#domaines">Domaines</a></li>
+        <li><a href="index.html#avocat">Le Cabinet</a></li>
+        <li><a href="consultation.html" class="active">Consultation</a></li>
+        <li><a href="consultation.html" class="btn-nav">Prendre rendez-vous</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ========== EN-TÊTE ========== -->
+  <header class="page-header">
+    <div class="container">
+      <span class="eyebrow">Premier contact</span>
+      <h1>Demander une consultation</h1>
+      <p>Décrivez votre situation en quelques mots, choisissez le format de consultation qui vous convient, et nous reviendrons vers vous sous 24h ouvrées.</p>
+    </div>
+  </header>
+
+  <!-- ========== CONSULTATION : TARIFS + FORMULAIRE ========== -->
+  <div class="container">
+    <div class="consultation-layout">
+
+      <!-- TARIFS --
+      <aside class="tarifs-liste">
+        <article class="tarif-carte selectionne" data-tarif="decouverte">
+          <div class="tarif-haut">
+            <h3>Premier échange</h3>
+            <span class="tarif-prix">Gratuit</span>
+          </div>
+          <p>15 minutes par téléphone pour évaluer la nature de votre demande et vous orienter.</p>
+        </article>
+
+        <article class="tarif-carte" data-tarif="standard">
+          <div class="tarif-haut">
+            <h3>Consultation standard</h3>
+            <span class="tarif-prix">120 €</span>
+          </div>
+          <p>45 minutes en cabinet ou visioconférence, avec analyse précise de votre dossier.</p>
+        </article>
+
+        <article class="tarif-carte" data-tarif="approfondie">
+          <div class="tarif-haut">
+            <h3>Consultation approfondie</h3>
+            <span class="tarif-prix">220 €</span>
+          </div>
+          <p>1h30 avec étude préalable des documents transmis et plan d'action détaillé remis par écrit.</p>
+        </article>
+
+        <article class="tarif-carte" data-tarif="urgence">
+          <div class="tarif-haut">
+            <h3>Urgence (sous 48h)</h3>
+            <span class="tarif-prix">280 €</span>
+          </div>
+          <p>Prise en charge prioritaire pour les situations nécessitant une réponse rapide.</p>
+        </article>
+      </aside> -->
+
+      <!-- FORMULAIRE -->
+      <div class="formulaire">
+        <h2>Vos informations</h2>
+        <p>Tous les champs marqués d'un astérisque (*) sont requis.</p>
+
+        <form id="formConsultation">
+          <div class="form-ligne">
+            <div class="champ">
+              <label for="prenom">Prénom *</label>
+              <input type="text" id="prenom" name="prenom" required />
+            </div>
+            <div class="champ">
+              <label for="nom">Nom *</label>
+              <input type="text" id="nom" name="nom" required />
+            </div>
+          </div>
+
+          <div class="form-ligne">
+            <div class="champ">
+              <label for="email">E-mail *</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+            <div class="champ">
+              <label for="telephone">Téléphone *</label>
+              <input type="tel" id="telephone" name="telephone" required />
+            </div>
+          </div>
+
+          <div class="champ">
+            <label for="domaine">Domaine concerné *</label>
+            <select id="domaine" name="domaine" required>
+              <option value="">Sélectionnez un domaine</option>
+              <option value="affaires">Droit des affaires</option>
+              <option value="social">Droit social</option>
+              <option value="famille">Droit de la famille</option>
+              <option value="immobilier">Droit immobilier</option>
+              <option value="autre">Autre / je ne sais pas</option>
+            </select>
+          </div>
+
+          <div class="champ">
+            <label for="message">Décrivez brièvement votre situation *</label>
+            <textarea id="message" name="message" required placeholder="Quelques lignes suffisent pour nous permettre de préparer l'échange."></textarea>
+          </div>
+
+          <div class="champ-checkbox">
+            <input type="checkbox" id="rgpd" name="rgpd" required />
+            <label for="rgpd">J'accepte que mes données soient utilisées dans le cadre du traitement de ma demande, conformément à la politique de confidentialité du cabinet.</label>
+          </div>
+
+          <button type="submit" class="btn btn-primaire btn-form">Envoyer ma demande</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ========== FAQ ========== 
+  <section class="section-faq">
+    <div class="container">
+      <span class="eyebrow" style="display:block;text-align:center">Questions fréquentes</span>
+      <h2 style="text-align:center;margin-bottom:2.5rem">Avant de nous contacter</h2>
+
+      <div class="faq-liste">
+        <div class="faq-item">
+          <button class="faq-question">
+            Combien de temps avant d'obtenir une réponse ?
+            <span class="faq-icone">+</span>
+          </button>
+          <div class="faq-reponse">
+            <p>Nous répondons à toute demande sous 24h ouvrées. Pour les situations urgentes, sélectionnez l'option « Urgence » afin d'être recontacté sous 48h maximum.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            La première consultation est-elle vraiment gratuite ?
+            <span class="faq-icone">+</span>
+          </button>
+          <div class="faq-reponse">
+            <p>Oui. Le premier échange de 15 minutes par téléphone permet d'évaluer la nature de votre demande, sans aucun engagement ni frais de votre part.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Puis-je consulter à distance ?
+            <span class="faq-icone">+</span>
+          </button>
+          <div class="faq-reponse">
+            <p>Toutes nos consultations standards et approfondies sont disponibles en visioconférence, avec la même qualité d'échange qu'un rendez-vous en cabinet.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Quels documents dois-je préparer ?
+            <span class="faq-icone">+</span>
+          </button>
+          <div class="faq-reponse">
+            <p>Tout document utile à votre dossier (contrats, courriers, jugements) nous aide à préparer l'échange. Nous vous indiquerons précisément quoi transmettre après votre prise de contact.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- ========== PIED DE PAGE ========== -->
+  <footer>
+    <div class="container footer-inner">
+      <span class="footer-logo">Vasseur &amp; Associés</span>
+      <ul class="footer-liens">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="index.html#domaines">Domaines</a></li>
+        <li><a href="index.html#avocat">Cabinet</a></li>
+        <li><a href="consultation.html">Consultation</a></li>
+      </ul>
+      <span>© 2026 LAW & TAX; International Office. Tous droits réservés.</span>
+    </div>
+  </footer>
+
+  <!-- ========== SCRIPTS ========== -->
+  <script>
+    // Navbar scroll
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 0);
+    });
+
+    // Menu mobile
+    const toggle = document.getElementById('navToggle');
+    const links  = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => {
+      links.classList.toggle('ouvert');
+    });
+
+    // Sélection des tarifs
+    const tarifs = document.querySelectorAll('.tarif-carte');
+    tarifs.forEach(carte => {
+      carte.addEventListener('click', () => {
+        tarifs.forEach(c => c.classList.remove('selectionne'));
+        carte.classList.add('selectionne');
+      });
+    });
+
+    // FAQ accordéon
+    document.querySelectorAll('.faq-item').forEach(item => {
+      const question = item.querySelector('.faq-question');
+      question.addEventListener('click', () => {
+        const dejaOuvert = item.classList.contains('ouvert');
+        document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('ouvert'));
+        if (!dejaOuvert) item.classList.add('ouvert');
+      });
+    });
+
+    // Formulaire (démonstration — à connecter à un backend)
+    document.getElementById('formConsultation').addEventListener('submit', (e) => {
+      e.preventDefault();
+      alert('Merci ! Votre demande a bien été enregistrée. Nous vous répondrons sous 24h ouvrées.');
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>
